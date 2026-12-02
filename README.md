@@ -10,6 +10,7 @@ Sealed-letter invitations to our D&D campaign (Žemaitija, 1398), ported from a 
 | Samanta | https://almantask.github.io/dnd-invites/samanta/ |
 | Viktorija Marija | https://almantask.github.io/dnd-invites/viktorija-marija/ |
 | Rokas | https://almantask.github.io/dnd-invites/rokas/ |
+| Vytautas | https://almantask.github.io/dnd-invites/vytautas/ |
 
 Releases: https://github.com/Almantask/dnd-invites/releases
 

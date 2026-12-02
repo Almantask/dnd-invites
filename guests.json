@@ -30,5 +30,13 @@
     "vocativeZem": "Rokā",
     "meeting": "pas Donatą ir Almantą Kaune",
     "meetingZem": "pas Donata ė Almanta Kaunė"
+  },
+  {
+    "slug": "vytautas",
+    "name": "Vytautas",
+    "vocative": "Vytautai",
+    "vocativeZem": "Vītautā",
+    "meeting": "pas Donatą ir Almantą Kaune",
+    "meetingZem": "pas Donata ė Almanta Kaunė"
   }
 ]
