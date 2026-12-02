@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "donata",
+    "name": "Donata",
+    "vocative": "Donata",
+    "vocativeZem": "Donata",
+    "meeting": "pas tave ir Almantą Kaune",
+    "meetingZem": "pas tavi ė Almanta Kaunė"
+  },
+  {
+    "slug": "samanta",
+    "name": "Samanta",
+    "vocative": "Samanta",
+    "vocativeZem": "Samanta",
+    "meeting": "pas Donatą ir Almantą Kaune",
+    "meetingZem": "pas Donata ė Almanta Kaunė"
+  },
+  {
+    "slug": "viktorija-marija",
+    "name": "Viktorija Marija",
+    "vocative": "Viktorija Marija",
+    "vocativeZem": "Viktorija Marija",
+    "meeting": "pas Donatą ir Almantą Kaune",
+    "meetingZem": "pas Donata ė Almanta Kaunė"
+  },
+  {
+    "slug": "rokas",
+    "name": "Rokas",
+    "vocative": "Rokai",
+    "vocativeZem": "Rokā",
+    "meeting": "pas Donatą ir Almantą Kaune",
+    "meetingZem": "pas Donata ė Almanta Kaunė"
+  }
+]

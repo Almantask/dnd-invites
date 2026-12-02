@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kvietimas: {{name}}</title>
+<meta property="og:title" content="Kvietimas: {{name}}">
+<meta property="og:description" content="Laiškas iš Medininkų žemės. Laužk antspaudą tik viena(s).">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="worn-edge" x="-3%" y="-3%" width="106%" height="106%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="noise"></feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+  </filter>
+</svg>
+<main class="page">
+
+<div class="env" id="env">
+  <div class="env-body"></div>
+  <svg class="env-folds" viewBox="0 0 160 105" preserveAspectRatio="none" aria-hidden="true">
+    <polygon points="0,0 0,105 70,56" fill="rgba(120,80,40,0.10)"></polygon>
+    <polygon points="160,0 160,105 90,56" fill="rgba(120,80,40,0.13)"></polygon>
+    <polygon points="0,105 80,46 160,105" fill="rgba(150,105,55,0.16)"></polygon>
+    <path d="M0 105 L80 46 L160 105" fill="none" stroke="rgba(90,55,25,0.35)" stroke-width="0.4"></path>
+    <!-- worn creases: a dark fold with a light ridge beside it -->
+    <path d="M0 52 C40 51 70 54 104 52 S150 51 160 53" fill="none" stroke="rgba(90,55,25,0.16)" stroke-width="0.3"></path>
+    <path d="M0 52.7 C40 51.7 70 54.7 104 52.7 S150 51.7 160 53.7" fill="none" stroke="rgba(255,244,215,0.22)" stroke-width="0.25"></path>
+  </svg>
+  <div class="env-label">
+    <div class="env-name">{{name}}</div>
+    <div class="env-note">— laužk ontspauda tėktā vėins —</div>
+  </div>
+  <div class="flap"><div class="flap-wrap"><div class="flap-paper"></div></div></div>
+  <button class="seal" id="seal" type="button" aria-label="Laužti antspaudą ir atplėšti voką">
+    <svg viewBox="0 0 200 200" width="132" height="132" aria-hidden="true">
+      <defs>
+        <radialGradient id="wax" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#c8372b"></stop><stop offset="0.55" stop-color="#8e1a17"></stop><stop offset="1" stop-color="#4e0b0b"></stop></radialGradient>
+        <path id="ring" d="M100 100 m-76 0 a76 76 0 1 1 152 0 a76 76 0 1 1 -152 0"></path>
+      </defs>
+      <path d="M100 6 C126 4 142 16 160 26 C178 37 193 54 192 78 C196 100 189 114 194 130 C191 157 172 175 150 185 C130 195 113 190 96 195 C72 195 55 187 40 173 C21 159 9 141 8 117 C4 97 12 82 9 62 C15 38 34 21 56 13 C72 7 86 9 100 6 Z" fill="url(#wax)"></path>
+      <circle cx="100" cy="100" r="64" fill="none" stroke="#5a0d0c" stroke-width="3" opacity="0.8"></circle>
+      <circle cx="100" cy="100" r="88" fill="none" stroke="#e46a55" stroke-width="1" opacity="0.35"></circle>
+      <text font-family="Cinzel Decorative, serif" font-size="14" letter-spacing="3" fill="#f0b39d" opacity="0.75"><textPath href="#ring" startOffset="0">ŽEMAITĖJĖ · ANNO · 1398 ·</textPath></text>
+      <g transform="translate(42 34) scale(1.25)">
+        <path transform="translate(0.8 1.2)" fill="#e0705e" opacity="0.45" d="M19 33 C21 29 26 27 30 25 L32 18 L37 22 C42 20 47 22 52 28 C60 36 66 48 66 60 C67 65 70 67 74 66 L72 71 C70 74 68 76 68 80 L70 90 L60 90 L58 82 C56 78 52 76 50 78 L52 90 L42 90 L43 80 C42 74 42 68 44 62 C40 62 34 64 28 64 L24 63 L28 58 C33 57 37 56 40 54 C38 52 33 51 28 51 L24 52 L27 46 C32 45 37 44 40 42 C37 40 32 38 27 39 C24 38 21 36 19 33 Z"></path>
+        <path fill="#3f0808" d="M19 33 C21 29 26 27 30 25 L32 18 L37 22 C42 20 47 22 52 28 C60 36 66 48 66 60 C67 65 70 67 74 66 L72 71 C70 74 68 76 68 80 L70 90 L60 90 L58 82 C56 78 52 76 50 78 L52 90 L42 90 L43 80 C42 74 42 68 44 62 C40 62 34 64 28 64 L24 63 L28 58 C33 57 37 56 40 54 C38 52 33 51 28 51 L24 52 L27 46 C32 45 37 44 40 42 C37 40 32 38 27 39 C24 38 21 36 19 33 Z"></path>
+        <path d="M38 27 C42 30 46 31 50 30" fill="none" stroke="#e9cfa2" stroke-width="2.2" stroke-linecap="round" opacity="0.8"></path>
+        <circle cx="27" cy="29" r="1.3" fill="#e9cfa2" opacity="0.8"></circle>
+      </g>
+    </svg>
+  </button>
+</div>
+
+<article class="letter" id="letter" hidden>
+  <div class="langs" role="group" aria-label="Kalba">
+    <button type="button" data-lang="zem" aria-pressed="true">Žemaitėškā</button>
+    <button type="button" data-lang="lt" aria-pressed="false">Bendrine kalba</button>
+  </div>
+
+  <div lang="sgs" data-text="zem">
+    <div class="kicker">Medininkū žemė · 1398-ė metā</div>
+    <h1>Laba dėina, {{vocativeZem}}!</h1>
+    <p class="lead"><span class="dropcap">R</span>ašau skobē ė tīliuom, nes laika mažā, o ausū — par daug.</p>
+    <p>Keistė raitelē ėš rītu pasėruodė mūsa apīlinkiesė — nieks nežėn, katruo jē ė kuo jēms rēk. Keli sonkė, platė laivā so baltuom būrėm ė juodās krīžēs praplaukė Nemono — nesostuojė ė nieka nepasakė, kor plaukė. Žmuonis ėšsėgondė. Dėivā, ėpīkė, sont bluogus ženklus.</p>
+    <p>Tu žėnā, kas bova pėrma mūsa. Jogaila klastėngā suiėmė Kęstuti ė Vītauta. Kęstutis rasts pasmaugts Krėvuos pėlie, o Birotė — mūsiškė, Palonguos vaidilotė — paskandėnta. Vītauts pabiegė parsėrėdės tarnaitė. Do kartus jis bėga pas krīžiuotius ė do kartus ožrašė jēms mūsa žemė — ė do kartus atsėgrįžė prīš juos, kumet tėk Jogaila pasiūlė daugiau. Mūsa vīrā jam kraujė nepagailiejė. Dabā jis sied Vėlniou ė Trakūs, o mes vė lėkuom be sava vada.</p>
+    <p>Prieš vėinoulėka metu Vėlniou, Šventaragė slienie, užgesėna omžėna ognė, ėškėrta šventus ąžoulus, ožmošė žalčius, o ont Perkūna šventīklas pamatu pastatė katedra. Sak, vėsas šventas dvasės tumet parbiegė pas mus. Dabā Žemaitėjė — paskutėnė vėita vėsuo Europuo, kor dā dėg senuojė ognis. Ė vėsė tū žėn — ė Vėlnios, ė Krokova, ė Marienburgs.</p>
+    <p class="alone">Žemaitėjė lėka vėina.</p>
+    <div class="callout">
+      <div class="callout-sub">Žmuonis ėšsėgondė. Dėivā sont ženklus.</div>
+      <div class="callout-q">O kū darā tu?</div>
+    </div>
+    <p>Tad ieškuom savanuoriu, katrėi stuotu prīšintėis. Žemaitėjē rēk vėsū, katrėi dā nepasėdavė.</p>
+    <p class="meet">Pėrmuojė sosėitėms: sausė mienesė, {{meetingZem}}</p>
+    <div class="sign">
+      <div class="sign-by">Medininkū žemės bajuorū vardo —</div>
+      <div class="sign-name">Senāsis vaidila</div>
+    </div>
+    <p class="ps">P. S. Šėta laiška sudegink. Krīžiuotē tor ausū vėsor.</p>
+  </div>
+
+  <div data-text="lt" hidden>
+    <div class="kicker">Medininkų žemė · 1398-ųjų ruduo</div>
+    <h1>Laba diena, {{vocative}}!</h1>
+    <p class="lead"><span class="dropcap">R</span>ašau skubiai ir tyliai, nes laiko mažai, o ausų — per daug.</p>
+    <p>Keisti raiteliai iš rytų pasirodė mūsų apylinkėse — niekas nežino, kieno jie ir ko jiems reikia. Keletas sunkių, plačių laivų su baltomis burėmis ir juodais kryžiais praplaukė Nemunu — nesustojo ir niekam nepasakė, kur plaukia. Žmonės išsigandę. Dievai, įpykę, siunčia blogus ženklus.</p>
+    <p>Tu žinai, kas buvo prieš mus. Jogaila klastingai suėmė Kęstutį ir Vytautą. Kęstutis rastas pasmaugtas Krėvos pilyje, o Birutė — mūsiškė, Palangos vaidilutė — paskandinta. Vytautas pabėgo persirengęs tarnaite. Du kartus jis bėgo pas kryžiuočius ir du kartus užrašė jiems mūsų žemę — ir du kartus atsigręžė prieš juos, vos Jogaila pasiūlė daugiau. Mūsų vyrai jam kraujo negailėjo. Dabar jis sėdi Vilniuje ir Trakuose, o mes vėl likome be savo vado.</p>
+    <p>Prieš vienuolika metų Vilniuje, Šventaragio slėnyje, užgesino amžinąją ugnį, iškirto šventuosius ąžuolus, užmušė žalčius, o ant Perkūno šventyklos pamatų pastatė katedrą. Sako, visos šventos dvasios tada perbėgo pas mus. Dabar Žemaitija — paskutinė vieta visoje Europoje, kur dar dega senoji ugnis. Ir visi tai žino — ir Vilnius, ir Krokuva, ir Marienburgas.</p>
+    <p class="alone">Žemaitija liko viena.</p>
+    <div class="callout">
+      <div class="callout-sub">Žmonės išsigandę. Dievai siunčia ženklus.</div>
+      <div class="callout-q">O ką darai tu?</div>
+    </div>
+    <p>Todėl ieškome savanorių, kurie stotų priešintis. Žemaitijai reikia visų, kurie dar nepasidavė.</p>
+    <p class="meet">Pirmasis susitikimas: sausio mėnesį, {{meeting}}</p>
+    <div class="sign">
+      <div class="sign-by">Medininkų žemės bajorų vardu —</div>
+      <div class="sign-name">Senasis vaidila</div>
+    </div>
+    <p class="ps">P. S. Šį laišką sudegink. Kryžiuočiai turi ausų visur.</p>
+  </div>
+
+  <svg class="foot-seal" viewBox="0 0 40 40" width="44" height="44" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#8e1a17"></circle><circle cx="20" cy="20" r="13" fill="none" stroke="#4e0b0b" stroke-width="1.5"></circle></svg>
+</article>
+
+</main>
+<script src="../invite.js"></script>
+</body>
+</html>
